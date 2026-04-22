@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ediga Jaya Chandrika | Software Engineer</title>
+
+  <!-- Fonts & Animations -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .scroll-btn {
+      position: fixed;
+      right: 28px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(139, 92, 246, 0.5);
+      background: rgba(10, 6, 22, 0.8);
+      backdrop-filter: blur(10px);
+      color: #a78bfa;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .scroll-btn.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .scroll-btn:hover {
+      background: rgba(139, 92, 246, 0.25);
+      box-shadow: 0 0 14px rgba(139, 92, 246, 0.4);
+      transform: scale(1.1);
+    }
+
+    .scroll-btn:active {
+      transform: scale(0.92);
+    }
+
+    .scroll-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    #scrollUpBtn {
+      bottom: 84px;
+    }
+
+    #scrollDownBtn {
+      bottom: 28px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-content">
+      <h2 class="logo">J<span>C</span></h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">AI Projects</a></li>
+        <li><a href="#coding">Coding</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Animated Background Elements -->
+  <div class="bg-animations">
+    <div class="glow-bg glow-1"></div>
+    <div class="glow-bg glow-2"></div>
+  </div>
+
+  <section class="hero" id="home">
+    <div class="hero-content" data-aos="fade-down" data-aos-duration="1000">
+      <h1 data-aos="zoom-in" data-aos-delay="200">Hello, I'm <span class="accent-text">Ediga Jaya Chandrika</span></h1>
+      <p class="tagline" data-aos="fade-up" data-aos-delay="400">Software Engineer | .NET Developer</p>
+      <p class="intro" data-aos="fade-up" data-aos-delay="600">
+        Building scalable backend systems using ASP.NET Web API and REST APIs,
+        developing modern full-stack applications with React, and integrating Generative AI (LLMs, API integrations) to
+        deliver intelligent and
+        efficient solutions.
+      </p>
+
+      <div class="action-btns" data-aos="fade-up" data-aos-delay="800">
+        <a href="#contact" class="btn primary-btn">Contact Me</a>
+        <a href="assets/docs/Ediga_Jaya_Chandrika_Resume.pdf" download class="btn secondary-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="btn-icon">
+            <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+          </svg>
+          Resume
+        </a>
+        <a href="https://github.com/chandrika557" target="_blank" class="btn secondary-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="btn-icon">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+          </svg>
+          GitHub Profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="container" data-aos="fade-up">
+    <h2 class="section-title">About Me</h2>
+    <p class="about-text">
+      I am a Software Engineer specializing in .NET backend development, currently working at ValueMomentum.
+      I focus on building scalable backend services using ASP.NET Web API and REST APIs.
+      Alongside backend development, I am expanding my expertise in frontend technologies like React
+      to build complete full‑stack solutions. I am passionate about learning new technologies, contributing to tech
+      communities,
+      and exploring cloud and AI‑driven development.
+    </p>
+  </section>
+
+  <section id="skills" class="container" data-aos="fade-up">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+      <div class="skill-box" data-aos="flip-up" data-aos-delay="100">
+        <h3>Backend</h3>
+        <p>C#, ASP.NET Web API, .NET Framework, REST APIs</p>
+      </div>
+
+      <div class="skill-box" data-aos="flip-up" data-aos-delay="200">
+        <h3>Frontend</h3>
+        <p>React, JavaScript, HTML, CSS</p>
+      </div>
+
+      <div class="skill-box" data-aos="flip-up" data-aos-delay="300">
+        <h3>Cloud & Tools</h3>
+        <p>Azure (Learning), Git, GitHub, Postman, Swagger</p>
+      </div>
+
+      <div class="skill-box" data-aos="flip-up" data-aos-delay="400">
+        <h3>AI Tools</h3>
+        <p>Gemini AI, GitHub Copilot, ChatGPT, Claude</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="container" data-aos="fade-up">
+    <h2 class="section-title">Featured AI Projects</h2>
+
+    <div class="projects">
+      <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+        <h3>AI Document Processing Assistant</h3>
+        <p>AI-powered tool that extracts structured information from uploaded documents and provides automated
+          responses.</p>
+        <div class="tags">
+          <span>Python</span>
+          <span>Gemini AI</span>
+          <span>Streamlit</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+        <h3>Insurance Assistant Chatbot</h3>
+        <p>AI-based assistant that allows users to upload insurance-related documents and query information.</p>
+        <div class="tags">
+          <span>Streamlit</span>
+          <span>Gemini AI</span>
+          <span>Pinecone</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+        <h3>Task Management API</h3>
+        <p>REST API for managing tasks including CRUD operations and API documentation using Swagger.</p>
+        <div class="tags">
+          <span>ASP.NET Web API</span>
+          <span>C#</span>
+          <span>REST APIs</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+        <h3>React Learning Project</h3>
+        <p>Simple frontend application exploring component-based UI development.</p>
+        <div class="tags">
+          <span>React</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="coding" class="container" data-aos="fade-up">
+    <h2 class="section-title">Coding Platforms</h2>
+
+    <div class="coding-grid">
+      <!-- LeetCode -->
+      <div class="platform-card leetcode" data-aos="fade-up" data-aos-delay="100">
+        <div class="platform-header">
+          <svg class="platform-icon" viewBox="0 0 24 24" fill="#ffa116" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226a1.377 1.377 0 0 0-.004 1.948 1.377 1.377 0 0 0 1.946.004l5.406-5.406c.187-.187.441-.293.707-.293.553 0 1 .447 1 1 0 .266-.106.52-.293.707l-2.047 2.047a1.377 1.377 0 0 0 0 1.946 1.377 1.377 0 0 0 1.946 0l2.047-2.047a1.374 1.374 0 0 0 .438-.961 1.375 1.375 0 0 0-1.375-1.375zM7.335 1.752c-.187-.187-.441-.293-.707-.293a1.001 1.001 0 0 0-1 1c0 .266.106.52.293.707l2.047 2.047c.538.538 1.408.538 1.946 0a1.372 1.372 0 0 0 0-1.946L7.335 1.752zM17.791 17.125a1.377 1.377 0 0 0-1.946 0l-3.577 3.577a1.377 1.377 0 0 0 0 1.946 1.377 1.377 0 0 0 1.946 0l3.577-3.577a1.377 1.377 0 0 0 0-1.946zM11.023 13.9a1.377 1.377 0 0 0-1.946 0l-2.69 2.69a1.377 1.377 0 0 0 0 1.946 1.377 1.377 0 0 0 1.946 0l2.69-2.69a1.377 1.377 0 0 0 0-1.946z" />
+          </svg>
+          <h3>LeetCode</h3>
+        </div>
+        <div class="platform-stats">
+          <span class="stat-badge">Solved: 50+</span>
+          <span class="stat-badge">Rank: Top 30%</span>
+        </div>
+        <div class="activity-heatmap">
+          <div class="heatmap-cell level-1"></div>
+          <div class="heatmap-cell level-3"></div>
+          <div class="heatmap-cell"></div>
+          <div class="heatmap-cell level-4"></div>
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell level-1"></div>
+          <div class="heatmap-cell level-3"></div>
+          <div class="heatmap-cell"></div>
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell level-4"></div>
+          <div class="heatmap-cell level-1"></div>
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell level-3"></div>
+          <div class="heatmap-cell level-4"></div>
+        </div>
+        <a href="https://leetcode.com/u/jayachandrikae/" target="_blank" class="view-profile-btn">View Profile</a>
+      </div>
+
+      <!-- HackerRank -->
+      <div class="platform-card hackerrank" data-aos="fade-up" data-aos-delay="200">
+        <div class="platform-header">
+          <svg class="platform-icon" viewBox="0 0 24 24" fill="#2ec866" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm3.116 18.337l-2.029-2.029c-.2-.2-.524-.2-.724 0l-2.029 2.029c-.314.314-.824.314-1.138 0l-.362-.362c-.314-.314-.314-.824 0-1.138l2.029-2.029c.2-.2.2-.524 0-.724l-2.029-2.029c-.314-.314-.314-.824 0-1.138l.362-.362c.314-.314.824-.314 1.138 0l2.029 2.029c.2.2.524.2.724 0l2.029-2.029c.314-.314.824-.314 1.138 0l.362.362c.314.314.314.824 0 1.138l-2.029 2.029c-.2.2-.2.524 0 .724l2.029 2.029c.314.314.314.824 0 1.138l-.362.362c-.314.314-.824.314-1.138 0z" />
+          </svg>
+          <h3>HackerRank</h3>
+        </div>
+        <div class="platform-stats">
+          <span class="stat-badge">Golden Badge: Java</span>
+          <span class="stat-badge">Silver Badge: Problem Solving</span>
+        </div>
+        <div class="activity-heatmap">
+          <div class="heatmap-cell level-4"></div>
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell level-1"></div>
+          <div class="heatmap-cell level-3"></div>
+          <div class="heatmap-cell"></div>
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell level-4"></div>
+          <div class="heatmap-cell level-3"></div>
+          <div class="heatmap-cell level-1"></div>
+          <div class="heatmap-cell"></div>
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell level-4"></div>
+          <div class="heatmap-cell level-3"></div>
+          <div class="heatmap-cell level-1"></div>
+        </div>
+        <a href="https://www.hackerrank.com/profile/jayachandrikae21" target="_blank" class="view-profile-btn">View
+          Profile</a>
+      </div>
+
+      <!-- CodeChef -->
+      <div class="platform-card codechef" data-aos="fade-up" data-aos-delay="400">
+        <div class="platform-header">
+          <svg class="platform-icon" viewBox="0 0 24 24" fill="#d38c28" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M21 4.5l-1-1.5H4l-1 1.5c-1 1.5-.5 3 0 4 .5 1 2 1.5 3 1.5.5 0 1 0 1.5-.5V19c0 1.1.9 2 2 2h5c1.1 0 2-.9 2-2V9.5c.5.5 1 .5 1.5.5 1 0 2.5-.5 3-1.5.5-1 1-2.5 0-4zM7.5 9c-.8 0-1.5-.7-1.5-1.5S6.7 6 7.5 6s1.5.7 1.5 1.5S8.3 9 7.5 9zm9 0c-.8 0-1.5-.7-1.5-1.5S15.7 6 16.5 6s1.5.7 1.5 1.5S17.3 9 16.5 9z" />
+          </svg>
+          <h3>CodeChef</h3>
+        </div>
+        <div class="platform-stats">
+          <span class="stat-badge">Rating: 1200+</span>
+          <span class="stat-badge">Stars: 1★</span>
+        </div>
+        <div class="activity-heatmap">
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell level-1"></div>
+          <div class="heatmap-cell level-3"></div>
+          <div class="heatmap-cell level-4"></div>
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell"></div>
+          <div class="heatmap-cell level-1"></div>
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell level-4"></div>
+          <div class="heatmap-cell level-3"></div>
+          <div class="heatmap-cell"></div>
+          <div class="heatmap-cell level-2"></div>
+          <div class="heatmap-cell level-1"></div>
+          <div class="heatmap-cell level-4"></div>
+        </div>
+        <a href="https://www.codechef.com/users/jayachandrikae" target="_blank" class="view-profile-btn">View
+          Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="container" data-aos="fade-up">
+    <h2 class="section-title">Experience & Leadership</h2>
+
+    <div class="timeline">
+      <div class="box" data-aos="fade-right" data-aos-delay="100">
+        <h3>Work Experience</h3>
+
+        <div class="box-item">
+          <div class="exp-header">
+            <img src="assets/images/image 4.jpg" alt="ValueMomentum Logo" class="exp-logo">
+            <div>
+              <p class="title">Software Engineer – ValueMomentum</p>
+              <p class="date">Dec 2024 – Present</p>
+            </div>
+          </div>
+          <ul>
+            <li>Developed backend services using ASP.NET Web API</li>
+            <li>Collaborated with teams to identify and resolve critical bugs, ensuring optimal system performance and
+              reliability.</li>
+            <li>Modernized SIS application by converting ADO.NET logic to optimized SQL Server queries in .NET MVC.</li>
+            <li>Contributed to ACE (Adhoc Document Generator) using Blazor for dynamic document generation, Performed
+              data validation, transformation, and debugging across applications.</li>
+          </ul>
+        </div>
+
+        <div class="box-item" style="margin-top: 25px;">
+          <div class="exp-header">
+            <img src="assets/images/image 5.jpg" alt="Revature Logo" class="exp-logo">
+            <div>
+              <p class="title">Java Full Stack Trainee – Revature</p>
+              <p class="date">Jul 2024 – Dec 2024</p>
+            </div>
+          </div>
+          <ul>
+            <li>Build full-stack application utilizing Java, SQL, and modern frontend web technologies.</li>
+            <li>Developed a Role-Based E-Commerce application using Java, Spring Boot, and Microservices architecture.
+            </li>
+            <li>Implemented authentication, authorization, and role-based access control (Admin, Customer, Retailer).
+            </li>
+            <li>Utilized GitHub Copilot for code generation, debugging support, and learning new technologies.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="box" data-aos="fade-left" data-aos-delay="200">
+        <h3>Leadership & Community</h3>
+
+        <div class="box-item">
+          <div class="exp-header">
+            <img src="assets/images/image 6.png" alt="Google Logo" class="exp-logo">
+            <div>
+              <p class="title">Google Developer Student Clubs</p>
+              <p class="date">Participant Member</p>
+            </div>
+          </div>
+          <ul>
+            <li>Active member of the Google Developer Student community</li>
+            <li>Participated in technical workshops and projects</li>
+            <li>Collaborated with peers to build innovative software solutions addressing local problems</li>
+            <li>Attended specialized training sessions on Google Cloud and modern web technologies</li>
+          </ul>
+        </div>
+
+        <div class="box-item" style="margin-top: 25px;">
+          <div class="exp-header">
+            <img src="assets/images/image 7.jpg" alt="Microsoft Logo" class="exp-logo">
+            <div>
+              <p class="title">Microsoft Learn Student Ambassador</p>
+              <p class="date">2023 – 2024</p>
+            </div>
+          </div>
+          <ul>
+            <li>Promoted Microsoft technologies within student communities</li>
+            <li>Organized technical sessions and events</li>
+            <li>Achieved Beta level recognition</li>
+            <li>Mentored students in cloud computing and guided them through hands-on Azure practical labs</li>
+            <li>Hosted workshops to drive adoption of AI and modern developer tools across campus</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="activities" class="container" data-aos="fade-up">
+    <h2 class="section-title">Activities</h2>
+    <div class="activities-grid">
+      <div class="activity-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="assets/images/image 1.jpg" alt="Microsoft Fabric Event" class="activity-img">
+        <div class="activity-content">
+          <h3>Microsoft Fabric Session by Cyann</h3>
+          <p>
+            Attended an insightful session on overcoming data architecture challenges using Microsoft Fabric.
+            Explored how unified platforms streamline data engineering, analytics, and secure data handling
+            (RLS/CLS) to build architecture-first solutions.
+          </p>
+          <div class="tags">
+            <span>#MicrosoftFabric</span>
+            <span>#DataEngineering</span>
+            <span>#AI</span>
+            <span>#TechCommunity</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="activity-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="assets/images/image 2.jpg" alt="OpenSearch Hyderabad Meetup" class="activity-img">
+        <div class="activity-content">
+          <h3>OpenSearch Hyderabad Meetup at Amazon Office</h3>
+          <p>
+            Attended the OpenSearch meetup to explore the future of search technology and AI.
+            Gained practical insights into scaling search systems, improving search relevancy for enterprise
+            applications,
+            and the crucial role of search in large-scale AI-driven data platforms.
+          </p>
+          <div class="tags">
+            <span>#OpenSearch</span>
+            <span>#SearchTechnology</span>
+            <span>#AI</span>
+            <span>#TechCommunity</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="activity-card" data-aos="fade-up" data-aos-delay="300">
+        <img src="assets/images/image 3.jpg" alt="Google Cloud Gen AI Labs" class="activity-img">
+        <div class="activity-content">
+          <h3>Google Cloud Gen AI Labs</h3>
+          <p>
+            Attended the Google Cloud Gen AI Labs Series at the Google Office in Hyderabad.
+            Got hands-on experience with Generative AI technologies and learned from experts.
+            Highlights included networking with innovators and developing a custom AI Agent using Google’s AI ecosystem.
+          </p>
+          <div class="tags">
+            <span>#GoogleCloud</span>
+            <span>#GenAI</span>
+            <span>#AIInnovation</span>
+            <span>#TechCommunity</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="container" data-aos="fade-up">
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="certifications-grid">
+
+      <!-- Microsoft Azure Fundamentals -->
+      <div class="cert-card" data-aos="flip-up" data-aos-delay="100">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg"
+          alt="Microsoft Azure" class="cert-logo" />
+        <div class="cert-info">
+          <h3>Azure Fundamentals (AZ-900)</h3>
+          <p>Microsoft</p>
+        </div>
+      </div>
+
+      <!-- GitHub Copilot -->
+      <div class="cert-card" data-aos="flip-up" data-aos-delay="300">
+        <svg class="cert-logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"
+            fill="#181717" />
+        </svg>
+        <div class="cert-info">
+          <h3>GitHub Copilot Certification</h3>
+          <p>GitHub</p>
+        </div>
+      </div>
+
+      <!-- Microsoft Azure Data Fundamentals (DP-900) -->
+      <div class="cert-card" data-aos="flip-up" data-aos-delay="100">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg"
+          alt="Microsoft Azure" class="cert-logo" />
+        <div class="cert-info">
+          <h3>Azure Data Fundamentals (DP-900)</h3>
+          <p>Microsoft</p>
+        </div>
+      </div>
+
+      <!-- Generative AI -->
+      <div class="cert-card" data-aos="flip-up" data-aos-delay="500">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Udemy_logo.svg" alt="Udemy Logo" class="cert-logo"
+          style="width: 70px; height: auto; transform: translateZ(50px);" />
+        <div class="cert-info">
+          <h3>Generative AI for Beginners</h3>
+          <p>Udemy</p>
+        </div>
+      </div>
+
+      <!-- Oracle Cloud -->
+      <div class="cert-card" data-aos="flip-up" data-aos-delay="200">
+        <svg class="cert-logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M16 2H8C4.691 2 2 4.691 2 8v8c0 3.309 2.691 6 6 6h8c3.309 0 6-2.691 6-6V8c0-3.309-2.691-6-6-6zm-4 16c-3.309 0-6-2.691-6-6s2.691-6 6-6 6 2.691 6 6-2.691 6-6 6zm0-10c-2.206 0-4 1.794-4 4s1.794 4 4 4 4-1.794 4-4-1.794-4-4-4z"
+            fill="#C74634" />
+        </svg>
+        <div class="cert-info">
+          <h3>Cloud Infrastructure Foundations Associate</h3>
+          <p>Oracle</p>
+        </div>
+      </div>
+
+      <!-- Wipro -->
+      <div class="cert-card" data-aos="flip-up" data-aos-delay="400">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Wipro_Primary_Logo_Color_RGB.svg" alt="Wipro"
+          class="cert-logo" />
+        <div class="cert-info">
+          <h3>TalentNext Java Full Stack</h3>
+          <p>Wipro</p>
+        </div>
+      </div>
+
+      <!-- Python Basic -->
+      <div class="cert-card" data-aos="flip-up" data-aos-delay="500">
+        <svg class="cert-logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M11.851 2c-2.455 0-4.631.503-4.631 2.928v2.87h4.814v.667H5.669c-2.736 0-3.327 1.528-3.327 3.33v1.898c0 1.972.636 3.428 3.52 3.428h1.166v-2.834c0-2.376 1.857-3.649 4.192-3.649h3.768c1.336 0 2.391-.884 2.391-2.215V4.687C17.379 2.502 15.114 2 11.851 2zm-1.895 2.222a.964.964 0 110 1.927.964.964 0 010-1.927zm7.567 4.398c-1.332 0-1.868.807-1.868 2.05v3.42c0 2.455-1.996 3.323-4.628 3.323H6.18c-2.037 0-2.822 1.054-2.822 3.011v2.12c0 2.193 1.258 3.455 5.567 3.455 3.354 0 5.488-.517 5.488-2.909v-2.903h-4.814v-.667h6.365c2.736 0 3.327-1.528 3.327-3.33v-1.897c0-1.973-.636-3.428-3.52-3.428h-3.818v1.654zm-2.002 9.479a.964.964 0 110 1.928.964.964 0 010-1.928z"
+            fill="#3776AB" />
+        </svg>
+        <div class="cert-info">
+          <h3>Python (Basic)</h3>
+          <p>HackerRank</p>
+        </div>
+      </div>
+
+      <!-- Microsoft Learn Student Ambassadors -->
+      <div class="cert-card" data-aos="flip-up" data-aos-delay="600">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg" alt="Microsoft"
+          class="cert-logo" />
+        <div class="cert-info">
+          <h3>Microsoft Learn student Ambassador Beta Level Certified</h3>
+          <p>Microsoft Learn Student Ambassadors</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="container" data-aos="fade-up">
+    <h2 class="section-title">Let's Talk</h2>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Email: jayachandrikae2002@gmail.com</p>
+        <p>Phone: 8688286654</p>
+        <p>Location: Hyderabad, India</p>
+
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/jaya-chandrika-8a138924a/" target="_blank" class="social-icon linkedin"
+            title="LinkedIn Profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+            </svg>
+          </a>
+          <a href="https://github.com/chandrika557" target="_blank" class="social-icon github" title="GitHub Profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+            </svg>
+          </a>
+          <a href="assets/docs/Ediga_Jaya_Chandrika_Resume.pdf" download class="btn secondary-btn"
+            style="padding: 12px 24px; font-size: 14px; height: 50px;">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="btn-icon">
+              <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+            </svg>
+            Resume
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" id="contactForm">
+        <input type="hidden" name="access_key" value="b873ae11-f39e-4621-8ff6-7ab730074faf">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" rows="5" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+        <div id="form-result" class="form-result"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Scroll Buttons -->
+  <button class="scroll-btn" id="scrollUpBtn" aria-label="Scroll to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </svg>
+  </button>
+  <button class="scroll-btn" id="scrollDownBtn" aria-label="Scroll to bottom" title="Scroll down">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <footer>
+    <h3>Ediga Jaya Chandrika</h3>
+    <p>Software Engineer | .NET Developer</p>
+    <p>© 2026 Ediga Jaya Chandrika. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Library Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+  <!-- Custom Logic Scripts -->
+  <script src="js/animations.js"></script>
+  <script src="js/contact.js"></script>
+
+  <script>
+    (function () {
+      var upBtn = document.getElementById('scrollUpBtn');
+      var downBtn = document.getElementById('scrollDownBtn');
+
+      function update() {
+        var scrolled = window.scrollY;
+        var maxScroll = document.body.scrollHeight - window.innerHeight;
+        // Up: show after scrolling 200px
+        upBtn.classList.toggle('show', scrolled > 200);
+        // Down: hide when near the bottom (within 100px)
+        downBtn.classList.toggle('show', scrolled < maxScroll - 100);
+      }
+
+      upBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+      downBtn.addEventListener('click', function () {
+        window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+      });
+
+      window.addEventListener('scroll', update);
+      update();
+    })();
+  </script>
+</body>
+
+</html>
